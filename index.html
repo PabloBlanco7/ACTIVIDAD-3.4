@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Portafolio de Pablo</title>
+  <meta name="description" content="Portafolio profesional de Pablo, consultor en procesos y diseño estratégico.">
+  <meta name="keywords" content="portafolio, consultoría, diseño, HTML, procesos">
+  <meta name="author" content="Pablo">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="./css/index.css">
+
+</head>
+<body>
+
+  <header>
+    <h1>Pablo Consultoría</h1>
+    <p>Diseño estratégico, procesos y visualización de datos</p>
+    <img src="personal.jpeg" alt="Foto profesional de Pablo" width="150">
+    <nav>
+      <ul>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#multimedia">Multimedia</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="blog">
+      <h2>Blog institucional</h2>
+      <article>
+        <h3>Cómo diseñar dashboards efectivos</h3>
+        <p>Una guía práctica para comunicar datos con impacto.</p>
+        <img src="dashboard.jpg" alt="Dashboard">
+      </article>
+      <aside>
+        <h4>Temas relacionados</h4>
+        <ul>
+          <li><a href="https://www.cyberclick.es/numerical-blog/que-es-un-dashboard">Visualización</a></li>
+          <li><a href="https://es.dashthis.com/blog/data-analytics-dashboard">Procesos</a></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="multimedia">
+      <h2>Multimedia</h2>
+      <video src="video.mp4" controls width="300"></video>
+      <audio src="audio.mp3" controls></audio>
+    </section>
+
+    <section id="productos">
+      <h2>Productos</h2>
+      <table>
+        <thead>
+          <tr><th>Producto</th><th>Precio</th><th>Cantidad</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Plantilla HTML institucional</td><td>$50.000</td><td>1</td></tr>
+          <tr><td>Dashboard modular</td><td>$120.000</td><td>2</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="3">Total estimado: $290.000</td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form action="/enviar" method="post">
+        <fieldset>
+          <legend>Formulario de contacto</legend>
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required minlength="3">
+
+          <label for="correo">Correo:</label>
+          <input type="email" id="correo" name="correo" required>
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" required></textarea>
+
+          <button type="submit">Enviar</button>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <p>Para más información, visita el sitio institucional:  
+  <a href="https://www.ejemplo.com" target="_blank">www.ejemplo.com</a>
+  </p>
+
+  <footer>
+    <p>&copy; 2025 Pablo Consultoría</p>
+    <a href="#top">Volver arriba</a>
+  </footer>
+
+</body>
+</html>
